@@ -11,12 +11,6 @@
   <img src="https://komarev.com/ghpvc/?username=jxnass0001&color=11d452&style=for-the-badge" alt="Visitor Badge" />
 </p>
 
-## 🏆 GitHub Trophies
-
-<p align="left">
-  <img src="https://github-profile-trophy-mu.vercel.app/?username=jxnass0001&theme=radical&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
-</p>
-
 ## 💻 Tech Stack
 
 <p align="left">
